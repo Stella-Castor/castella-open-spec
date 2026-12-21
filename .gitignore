@@ -1,0 +1,9 @@
+# Autonomous life sandbox runtime data
+data/life_sandbox/
+*.ots.tmp
+.env
+
+# Python local artifacts
+__pycache__/
+*.py[cod]
+.venv/
